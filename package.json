@@ -4,10 +4,12 @@
   "main": "index.js",
   "scripts": {
     "test": "jest"
-
   },
   "keywords": [],
   "author": "Pedro",
   "license": "MIT",
-  "description": "progama para calculo de solidos geometricos"
+  "description": "progama para calculo de solidos geometricos",
+  "dependencies": {
+    "jest": "^30.2.0"
+  }
 }
